@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana Image Editor",
+  "description": "An application to upload an image and use a text prompt to edit it with the power of the Gemini 'Nano Banana' model.",
+  "requestFramePermissions": []
+}
